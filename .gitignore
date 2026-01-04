@@ -1,0 +1,16 @@
+# Database credentials
+db.php
+
+# Environment files
+.env
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs
+*.log
